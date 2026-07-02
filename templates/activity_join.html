@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร่วมกิจกรรม — BelBot</title>
+  <link rel="stylesheet" href="/static/css/activity.css">
+</head>
+<body class="activity-body join-body">
+  <div class="join-stage">
+    <section class="slide active" data-page="1">
+      <div class="slide-inner slide-title join-wait">
+        <h1>ระดมไอเดีย: กิจกรรมวันแม่</h1>
+        <p>รอผู้ดำเนินรายการเริ่มกิจกรรม...</p>
+      </div>
+    </section>
+
+    <section class="slide" data-page="2">
+      <div class="slide-inner">
+        <h2>นึกถึง "วันแม่" คำแรกที่ผุดขึ้นมา คืออะไร?</h2>
+        <form id="form-page2" class="answer-form">
+          <input id="input-page2" type="text" maxlength="80" placeholder="พิมพ์คำตอบของคุณ" autocomplete="off" required>
+          <button type="submit" class="btn btn-primary">ส่ง</button>
+        </form>
+        <ul class="submitted-list" id="submitted-page2"></ul>
+      </div>
+    </section>
+
+    <section class="slide" data-page="3">
+      <div class="slide-inner">
+        <h2>มาปล่อยของกัน แชร์ไอเดีย "กิจกรรมวันแม่" ในงบ 15,000</h2>
+        <form id="form-page3" class="answer-form">
+          <input id="input-page3" type="text" maxlength="80" placeholder="พิมพ์ไอเดียของคุณ" autocomplete="off" required>
+          <button type="submit" class="btn btn-primary">ส่ง</button>
+        </form>
+        <ul class="submitted-list" id="submitted-page3"></ul>
+      </div>
+    </section>
+
+    <section class="slide" data-page="4">
+      <div class="slide-inner">
+        <h2>จัดลำดับรูปแบบกิจกรรมที่น่าสนใจที่สุด</h2>
+        <p class="hint">แตะเพื่อโหวตไอเดียที่คุณชอบที่สุด</p>
+        <div class="vote-list" id="vote-list"></div>
+      </div>
+    </section>
+  </div>
+  <script src="/static/js/activity_user.js"></script>
+</body>
+</html>

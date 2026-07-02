@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BelBot Activity — Presenter</title>
+  <link rel="stylesheet" href="/static/css/activity.css">
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+</head>
+<body class="activity-body">
+  <div class="activity-stage">
+    <div class="participant-badge" data-participant-count>0</div>
+
+    <section class="slide active" data-page="1">
+      <div class="slide-inner slide-title">
+        <div class="title-block">
+          <h1>ระดมไอเดีย: กิจกรรมวันแม่</h1>
+          <p>สำหรับทีม HR ร่วมกันเสนอรูปแบบกิจกรรมที่เหมาะกับองค์กร</p>
+        </div>
+        <div class="join-box">
+          <div id="qrcode"></div>
+          <div class="join-url" id="join-url"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-page="2">
+      <div class="slide-inner">
+        <h2>นึกถึง "วันแม่" คำแรกที่ผุดขึ้นมา คืออะไร?</h2>
+        <div class="wordcloud" id="cloud-page2"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-page="3">
+      <div class="slide-inner">
+        <h2>มาปล่อยของกัน แชร์ไอเดีย "กิจกรรมวันแม่" ในงบ 15,000</h2>
+        <div class="wordcloud" id="cloud-page3"></div>
+      </div>
+    </section>
+
+    <section class="slide" data-page="4">
+      <div class="slide-inner">
+        <h2>จัดลำดับรูปแบบกิจกรรมที่น่าสนใจที่สุด</h2>
+        <div class="ranking" id="ranking-list"></div>
+      </div>
+    </section>
+
+    <div class="controls">
+      <button id="btn-reset" class="btn btn-ghost">รีเซ็ต</button>
+      <button id="btn-prev" class="btn" disabled>ย้อนกลับ</button>
+      <button id="btn-next" class="btn btn-primary">ถัดไป</button>
+    </div>
+  </div>
+  <script src="/static/js/activity_admin.js"></script>
+</body>
+</html>
